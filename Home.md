@@ -50,7 +50,7 @@ Preview of an example:
 Online link for full version: [CPS_HouseholdService.wsdl](http://registry.fsb.belgium.be/platform/rest/location;datetime=2012-04-11T18:09:10.269Z/FSB/be/belgium/fsb/personServices/householdService/v1_00/CPS_HouseholdService.wsdl)
 * What is [DCAT](https://www.w3.org/TR/vocab-dcat/)?  
 DCAT stands for Data Catalog Vocabulary.
-It's an RDF vocabulary designed to facilitate interoperability between data catalogs published on the Web. 
+It's an RDF vocabulary designed to facilitate interoperability between data catalogs published on the Web.   
 Example of above WSDL converted to DCAT:
 ```
 @prefix dcat: <http://www.w3.org/ns/dcat#> .
