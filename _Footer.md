@@ -1,1 +1,1 @@
-<p>Fedict-WSDL2DCAT, open Summer of code 2016</p>
+Fedict-WSDL2DCAT | [oSoc16](http://2016.summerofcode.be/)
