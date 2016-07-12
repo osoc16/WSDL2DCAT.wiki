@@ -44,8 +44,7 @@ Preview of an example:
 	</wsdl:message>
 
 	....
-        ....
-
+       
 </wsdl:definitions>
 ```
 Online link for full version: [CPS_HouseholdService.wsdl](http://registry.fsb.belgium.be/platform/rest/location;datetime=2012-04-11T18:09:10.269Z/FSB/be/belgium/fsb/personServices/householdService/v1_00/CPS_HouseholdService.wsdl)
