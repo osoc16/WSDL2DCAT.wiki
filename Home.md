@@ -76,6 +76,57 @@ Example of above WSDL converted to DCAT:
 	dc:theme <http://publications.europa.eu/resource/authority/data-theme/GOVE> ;
 	dcat:distribution  <http://fsb.belgium.be/householdService/messages/v1_00/headerRequest>, <http://fsb.belgium.be/householdService/messages/v1_00/headerResponse>, <http://fsb.belgium.be/householdService/messages/v1_00/getHeadOfHouseholdRequest>, <http://fsb.belgium.be/householdService/messages/v1_00/getHeadOfHouseholdResponse>, <http://fsb.belgium.be/householdService/messages/v1_00/isHeadOfHouseholdRequest>, <http://fsb.belgium.be/householdService/messages/v1_00/isHeadOfHouseholdResponse>, <http://fsb.belgium.be/householdService/messages/v1_00/getHouseholdRequest>, <http://fsb.belgium.be/householdService/messages/v1_00/getHouseholdResponse>, <http://fsb.belgium.be/householdService/messages/v1_00/getHouseholdEventsRequest>, <http://fsb.belgium.be/householdService/messages/v1_00/getHouseholdEventsResponse>, <http://fsb.belgium.be/householdService/messages/v1_00/getNumberOfHouseholdMembersRequest>, <http://fsb.belgium.be/householdService/messages/v1_00/getNumberOfHouseholdMembersResponse> .
 
+
+<http://fsb.belgium.be/householdService/messages/v1_00/getHeadOfHouseholdRequest>
+	a dcat:Distribution ;
+	dc:description "Definition of the request message for the getHeadOfHousehold operation"@en .
+
+<http://fsb.belgium.be/householdService/messages/v1_00/getHeadOfHouseholdResponse>
+	a dcat:Distribution ;
+	dc:description "Definition of the response message for the getHeadOfHousehold operation"@en .
+
+<http://fsb.belgium.be/householdService/messages/v1_00/isHeadOfHouseholdRequest>
+	a dcat:Distribution ;
+	dc:description "Definition of the request message for the isHeadOfHousehold operation"@en .
+
+<http://fsb.belgium.be/householdService/messages/v1_00/isHeadOfHouseholdResponse>
+	a dcat:Distribution ;
+	dc:description "Definition of the response message for the isHeadOfHousehold operation"@en .
+
+<http://fsb.belgium.be/householdService/messages/v1_00/getNumberOfHouseholdMembersRequest>
+	a dcat:Distribution ;
+	dc:description "Definition of the request message for the getNumberOfHouseholdMembers operation"@en .
+
+<http://fsb.belgium.be/householdService/messages/v1_00/getNumberOfHouseholdMembersResponse>
+	a dcat:Distribution ;
+	dc:description "Definition of the response message for the getNumberOfHouseholdMembers operation"@en .
+
+<http://fsb.belgium.be/householdService/messages/v1_00/getHouseholdRequest>
+	a dcat:Distribution ;
+	dc:description "Definition of the request message for the getHousehold operation"@en .
+
+<http://fsb.belgium.be/householdService/messages/v1_00/getHouseholdResponse>
+	a dcat:Distribution ;
+	dc:description "Definition of the response message for the getHousehold operation"@en .
+
+<http://fsb.belgium.be/householdService/messages/v1_00/getHouseholdEventsRequest>
+	a dcat:Distribution ;
+	dc:description "Definition of the request message for the getHouseholdHistory operation"@en .
+
+<http://fsb.belgium.be/householdService/messages/v1_00/getHouseholdEventsResponse>
+	a dcat:Distribution ;
+	dc:description "Definition of the response message for the getHouseholdHistory operation"@en .
+
+<http://fsb.belgium.be/householdService/messages/v1_00/household>
+	a dcat:Distribution ;
+	dc:description "The household"@en .
+
+<http://fsb.belgium.be/householdService/messages/v1_00/householdEvents>
+	a dcat:Distribution ;
+	dc:description "The household history"@en .
+
+
+
 ```
 * Why convert to DCAT?  
 By converting to DCAT every service will be linked to each related ones.
