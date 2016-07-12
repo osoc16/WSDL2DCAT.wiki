@@ -101,33 +101,7 @@ Example of above WSDL converted to DCAT:
 	a dcat:Distribution ;
 	dc:description "Definition of the request message for the getNumberOfHouseholdMembers operation"@en .
 
-<http://fsb.belgium.be/householdService/messages/v1_00/getNumberOfHouseholdMembersResponse>
-	a dcat:Distribution ;
-	dc:description "Definition of the response message for the getNumberOfHouseholdMembers operation"@en .
-
-<http://fsb.belgium.be/householdService/messages/v1_00/getHouseholdRequest>
-	a dcat:Distribution ;
-	dc:description "Definition of the request message for the getHousehold operation"@en .
-
-<http://fsb.belgium.be/householdService/messages/v1_00/getHouseholdResponse>
-	a dcat:Distribution ;
-	dc:description "Definition of the response message for the getHousehold operation"@en .
-
-<http://fsb.belgium.be/householdService/messages/v1_00/getHouseholdEventsRequest>
-	a dcat:Distribution ;
-	dc:description "Definition of the request message for the getHouseholdHistory operation"@en .
-
-<http://fsb.belgium.be/householdService/messages/v1_00/getHouseholdEventsResponse>
-	a dcat:Distribution ;
-	dc:description "Definition of the response message for the getHouseholdHistory operation"@en .
-
-<http://fsb.belgium.be/householdService/messages/v1_00/household>
-	a dcat:Distribution ;
-	dc:description "The household"@en .
-
-<http://fsb.belgium.be/householdService/messages/v1_00/householdEvents>
-	a dcat:Distribution ;
-	dc:description "The household history"@en .
+...
 
 
 
