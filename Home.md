@@ -53,11 +53,13 @@ DCAT stands for Data Catalog Vocabulary.
 It's an RDF vocabulary designed to facilitate interoperability between data catalogs published on the Web.   
 Example of above WSDL converted to DCAT:
 ```
+<!--Prefix section-->
 @prefix dcat: <http://www.w3.org/ns/dcat#> .
 	@prefix dc: <http://purl.org/dc/terms/> .
 	@prefix foaf: <http://xmlns.com/foaf/0.1/> .
 	@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 
+<!--The Data Catalog-->
 <http://fsb.belgium.be/v1_01>
 	a dcat:Catalog ;
 	dc:title "The FSB web service catalogue"@en;
@@ -67,6 +69,7 @@ Example of above WSDL converted to DCAT:
 	dc:publisher <https://opencorporates.com/companies/be/0367302178> ;
 	dcat:dataset <http://fsb.belgium.be/householdService/v1_00> .
 
+<!--Service-->
 <http://fsb.belgium.be/householdService/v1_00>
 	a dcat:Dataset ;
 	dc:title "Service name http://fsb.belgium.be/householdService/v1_00"@en;
@@ -76,7 +79,7 @@ Example of above WSDL converted to DCAT:
 	dc:theme <http://publications.europa.eu/resource/authority/data-theme/GOVE> ;
 	dcat:distribution  <http://fsb.belgium.be/householdService/messages/v1_00/headerRequest>, <http://fsb.belgium.be/householdService/messages/v1_00/headerResponse>, <http://fsb.belgium.be/householdService/messages/v1_00/getHeadOfHouseholdRequest>, <http://fsb.belgium.be/householdService/messages/v1_00/getHeadOfHouseholdResponse>, <http://fsb.belgium.be/householdService/messages/v1_00/isHeadOfHouseholdRequest>, <http://fsb.belgium.be/householdService/messages/v1_00/isHeadOfHouseholdResponse>, <http://fsb.belgium.be/householdService/messages/v1_00/getHouseholdRequest>, <http://fsb.belgium.be/householdService/messages/v1_00/getHouseholdResponse>, <http://fsb.belgium.be/householdService/messages/v1_00/getHouseholdEventsRequest>, <http://fsb.belgium.be/householdService/messages/v1_00/getHouseholdEventsResponse>, <http://fsb.belgium.be/householdService/messages/v1_00/getNumberOfHouseholdMembersRequest>, <http://fsb.belgium.be/householdService/messages/v1_00/getNumberOfHouseholdMembersResponse> .
 
-
+<!--Distribution-->
 <http://fsb.belgium.be/householdService/messages/v1_00/getHeadOfHouseholdRequest>
 	a dcat:Distribution ;
 	dc:description "Definition of the request message for the getHeadOfHousehold operation"@en .
