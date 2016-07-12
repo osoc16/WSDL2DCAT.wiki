@@ -1,5 +1,5 @@
 # Fedict - WSDL2DCAT
-Application for transforming (using XSLT) WSDL/XSD to DCAT.
+Application for transforming WSDL/XSD from webservices to DCAT using XSLT.
 
 ## FAQ
 * What is [WSDL](https://en.wikipedia.org/wiki/Web_Services_Description_Language)?  
