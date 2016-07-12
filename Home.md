@@ -1,5 +1,5 @@
 # Fedict - WSDL2DCAT
-Application for transforming WSDL/XSD from webservices to DCAT using XSLT.
+Application for transforming WSDL/XSD from web services to DCAT using XSLT.
 
 ## FAQ
 * What is [WSDL](https://en.wikipedia.org/wiki/Web_Services_Description_Language)?  
@@ -74,7 +74,7 @@ Example of above WSDL converted to DCAT:
 <http://fsb.belgium.be/householdService/v1_00>
 	a dcat:Dataset ;
 	dc:title "Service name http://fsb.belgium.be/householdService/v1_00"@en;
-	dc:description "This is a fedict webservice named: http://fsb.belgium.be/householdService/v1_00"@en;
+	dc:description "This is a fedict web service named: http://fsb.belgium.be/householdService/v1_00"@en;
 	dc:identifier "householdService/v1_00"@en;
 	dc:language <http://publications.europa.eu/resource/authority/language/ENG> ;
 	dc:theme <http://publications.europa.eu/resource/authority/data-theme/GOVE> ;
@@ -102,10 +102,11 @@ Example of above WSDL converted to DCAT:
 	dc:description "Definition of the request message for the getNumberOfHouseholdMembers operation"@en .
 
 ...
-
-
-
 ```
+* What are the XSD files of the web services?
+
+These files are XML Schemas describing the structure of the web service operations.
+
 * Why convert to DCAT?  
 By converting to DCAT every service will be linked to each related ones.
 This way time will not be wasted for unnecessary searching.
