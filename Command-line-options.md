@@ -21,11 +21,10 @@ Output directory is ../src/files/output/dcat
 
 ## Operations with arguments
 ### WSDL2DCAT and FAMILIES2DCAT
-InputDirectory Format OutputDirectory TransformationDirectory
+InputDirectory Format OutputDirectory 
 
 | Argument | Description| 
 |------------|-------------------------------------------------------------------- |
 | InputDirectory  | Directory with wsdl, xsd or xml files who need to be translated. |
-| Format | File types needed for the input files in the input directory. | 
+| Format | File types (wsdl/xsd/xml) needed for the input files in the input directory. | 
 | OutputDirectory | Directory with dcat files.	| 
-| TransformationDirectory| Directory with XSL transformation files.	| 
