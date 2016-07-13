@@ -11,9 +11,9 @@ Use the following command:
 ![JAR CMD example](https://s31.postimg.org/77gwhlvsb/JARcmd_Example.png)
 ## Using provided BAT file 
 To make it easier, we've made a BAT file called **WSDL2DCAT.bat** (Windows only :zap:).   
-It can be found in the root: C:\Fedict\   
+It can be found in the root: Fedict\   
 Copy it to Desktop together with **uber-WSDL2DCAT-1.0-SNAPSHOT.jar** +   
-**files** folder inside C:\Fedict\WSDL2DCAT\src\   
+**files** folder if you want to use it elsewhere.
 To use it, simply double click on WSDL2DCAT.bat and you'll be welcomed by oldskool CMD UI.   
 ![BAT CMD example](https://s32.postimg.org/h5mjwy09h/BATcmd_Example.png)
 
@@ -26,22 +26,18 @@ requirements: Directory files/Transformation/XSL on the same level as the bat-fi
 3. If everything goes well, you'll find DCAT files in the DCAT folder.
 
 ```
-WSDL2DCAT
-    └───src
-        ├───files
-        │   ├───Input
-        │   │   ├───FAMILIES
-        │   │   ├───WSDL
-        │   │   └───XSD
-        │   ├───Output
-        │   │   └───DCAT
-        │   └───Transformation
-        │       └───XSL
-        └───main
-            └───java
-                └───com
-                    └───fedict
-                        └───wsdl2dcat
+
+fedict
+└───files
+    ├───Input
+    │   ├───FAMILIES
+    │   ├───WSDL
+    │   └───XSD
+    ├───Output
+    │   └───DCAT
+    └───Transformation
+        └───XSL
+
 
 ```
 Note: The above steps only applies for default usage.
