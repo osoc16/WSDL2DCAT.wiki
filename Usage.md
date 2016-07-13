@@ -9,7 +9,7 @@ Inside the folder C:\Fedict\WSDL2DCAT\target you'll find **uber-WSDL2DCAT-1.0-SN
 Copy it for example to Desktop.   
 Open CMD or bash depending on the OS you are using.   
 Use the following command:    
-`java -cp uber-WSDL2DCAT-1.0-SNAPSHOT.jar com.fedict.wsdl2dcat.WSDL2DCAT`   
+`java -cp uber-WSDL2DCAT-1.0-SNAPSHOT.jar com.fedict.wsdl2dcat.WSDL2DCAT [inputDirectory|format|outputDirectory]`   
 ![JAR CMD example](https://s31.postimg.org/77gwhlvsb/JARcmd_Example.png)
 ## Using provided BAT file (requires JAR file above)
 To make it easier, we've made a BAT file called **WSDL2DCAT.bat** (Windows only :zap:).   
