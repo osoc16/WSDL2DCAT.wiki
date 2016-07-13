@@ -11,8 +11,7 @@ Output directory is ../src/files/output/dcat
 
 
 
-## Operations with arguments
-InputDirectory Format OutputDirectory 
+## Options for bat-file and command
 
 | Argument | Description| Values|
 |------------|-------------------------------------------------------------------- |-------|
