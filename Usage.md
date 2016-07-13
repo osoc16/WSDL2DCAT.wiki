@@ -1,7 +1,6 @@
 # Usage
 ## Pre-requirements
 To use this tool you need an environment with Java Development Kit (JDK) installed.
-Next, you'll need an IDE like Netbeans, IntelliJ, ... for compiling and running the tool.
 
 ## Using compiled JAR
 After cloning the project, compile and run one time.   
