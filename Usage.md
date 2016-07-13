@@ -15,7 +15,7 @@ Use the following command:
 To make it easier, we've made a BAT file called **WSDL2DCAT.bat** (Windows only :zap:).   
 It can be found in the root: C:\Fedict\   
 Copy it to Desktop together with **uber-WSDL2DCAT-1.0-SNAPSHOT.jar** +   
-**files** folder inside C:\Fedict\WSDL2DCAT\src\
+**files** folder inside C:\Fedict\WSDL2DCAT\src\   
 To use it, simply double click on WSDL2DCAT.bat and you'll be welcomed by oldskool CMD UI.   
 ![BAT CMD example](https://s32.postimg.org/h5mjwy09h/BATcmd_Example.png)
 ## Inside IDE
