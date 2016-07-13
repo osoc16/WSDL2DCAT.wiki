@@ -7,12 +7,10 @@
 
 Logger output:
 ```
-java.lang.IllegalArgumentException: The argument (...) is not a directory
-	at com.fedict.wsdl2dcat.Converter.createDirectoryIfNeeded(Converter.java:203)
-	at com.fedict.wsdl2dcat.Converter.convertToDCAT(Converter.java:150)
-	at com.fedict.wsdl2dcat.Converter.convertToDCAT(Converter.java:101)
-	at com.fedict.wsdl2dcat.Converter.convertToDCAT(Converter.java:89)
-	at com.fedict.wsdl2dcat.WSDL2DCAT.main(WSDL2DCAT.java:46)
+java.lang.IllegalArgumentException: The input directory (..) is not a directory
+	at com.fedict.wsdl2dcat.Converter.convertToDCAT(Converter.java:115)
+	at com.fedict.wsdl2dcat.Converter.convertToDCAT(Converter.java:85)
+	at com.fedict.wsdl2dcat.WSDL2DCAT.main(WSDL2DCAT.java:69)
 ```
 ###File type
 * If there aren't files in the input directory with this file type there won't be a conversion.
