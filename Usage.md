@@ -3,7 +3,7 @@
 To use this tool you need an environment with Java Development Kit (JDK) installed.
 
 ## Using compiled JAR
-After cloning the project, compile and run one time.   
+
 Inside the folder C:\Fedict\WSDL2DCAT\target you'll find **uber-WSDL2DCAT-1.0-SNAPSHOT.jar**   
 Copy it for example to Desktop.   
 Open CMD or bash depending on the OS you are using.   
