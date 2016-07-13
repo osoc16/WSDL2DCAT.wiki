@@ -1,5 +1,5 @@
 ## Standard operations
-Output directory is ../src/files/output/dcat
+Output directory is ../files/output/dcat
 
 | Input directory                   | Format| Transformation file    | DCAT result
 | ----------|---------------------------|------|---------------------|------------------------------------------ |
