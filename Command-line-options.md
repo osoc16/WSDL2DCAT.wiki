@@ -1,6 +1,5 @@
 ## Standard operations
 Output directory is ../src/files/output/dcat
-### WSDL2DCAT
 
 | Input directory                   | Format| Transformation file    | DCAT result
 | ----------|---------------------------|------|---------------------|------------------------------------------ |
@@ -13,7 +12,6 @@ Output directory is ../src/files/output/dcat
 
 
 ## Operations with arguments
-### WSDL2DCAT and FAMILIES2DCAT
 InputDirectory Format OutputDirectory 
 
 | Argument | Description| Values|
