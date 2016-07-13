@@ -40,4 +40,3 @@ fedict
 
 
 ```
-Note: The above steps only applies for default usage.
