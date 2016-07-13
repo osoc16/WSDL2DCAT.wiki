@@ -4,9 +4,8 @@ To use this tool you need an environment with Java Development Kit (JDK) install
 
 ## Using compiled JAR
 
-Inside the folder C:\Fedict\WSDL2DCAT\target you'll find **uber-WSDL2DCAT-1.0-SNAPSHOT.jar**   
-Copy it for example to Desktop.   
-Open CMD or bash depending on the OS you are using.   
+Inside the folder Fedict\WSDL2DCAT\target you'll find **uber-WSDL2DCAT-1.0-SNAPSHOT.jar**     
+Open CMD or bash depending on your OS.   
 Use the following command:    
 `java -cp uber-WSDL2DCAT-1.0-SNAPSHOT.jar com.fedict.wsdl2dcat.WSDL2DCAT [inputDirectory|format|outputDirectory]`   
 ![JAR CMD example](https://s31.postimg.org/77gwhlvsb/JARcmd_Example.png)
