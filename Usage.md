@@ -10,8 +10,12 @@ Copy it for example to Desktop.
 Open CMD or bash depending on the OS you are using.   
 Use the following command:    
 `java -cp uber-WSDL2DCAT-1.0-SNAPSHOT.jar com.fedict.wsdl2dcat.WSDL2DCAT`   
-![JAR CMD example](https://drive.google.com/open?id=0B1x0q3aeixOfZ242T2RIWWpRSWM)
-## Inside IDE
+![JAR CMD example](https://s31.postimg.org/77gwhlvsb/JARcmd_Example.png)
+## Using provided BAT file (requires JAR file above)
+To make it easier, we've made a BAT file called WSDL2DCAT.bat (Windows only :zap:).   
+It can be found in the root: C:\Fedict\   
+To use it, simply double click on it and you'll be welcomed by oldskool CMD UI.   
+![BAT CMD example](https://s32.postimg.org/h5mjwy09h/BATcmd_Example.png)
 ## Inside IDE
 ### Steps for using (default)
 1. Put the WSDL, XSD or FAMILIES which you want to convert in their respective folders.
