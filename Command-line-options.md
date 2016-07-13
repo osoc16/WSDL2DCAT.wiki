@@ -4,11 +4,11 @@ Output directory is ../src/files/output/dcat
 
 | Input directory                   | Format| Transformation file    | DCAT result
 | ----------|---------------------------|------|---------------------|------------------------------------------ |
-| ../src/files/input/wsdl     | wsdl  | ../src/files/transformation/xsl/wsdl2dcat.xsl | prefix,catalog and dataset |(service) |
-| ../src/files/input/xsd      | xsd   | ../src/files/transformation/xsl/xsd2dcat.xsl | distribution (service) |
-| ../src/files/input/families | xml   | ../src/files/transformation/xsl/prefix_catalog_xml2dcat.xsl	| prefix and  catalog (families) |
-|  | xml   | ../src/files/transformation/xsl/dataset_xml2dcat.xsl	| dataset (families) |
-|  | xml   | ../src/files/transformation/xsl/distribution_xml2dcat.xsl	| distribution (families) |
+| ../files/input/wsdl     | wsdl  | ../files/transformation/xsl/wsdl2dcat.xsl | prefix,catalog and dataset |(service) |
+| ../files/input/xsd      | xsd   | ../files/transformation/xsl/xsd2dcat.xsl | distribution (service) |
+| ../files/input/families | xml   | ../files/transformation/xsl/prefix_catalog_xml2dcat.xsl	| prefix and  catalog (families) |
+|  | xml   | ../files/transformation/xsl/dataset_xml2dcat.xsl	| dataset (families) |
+|  | xml   | ../files/transformation/xsl/distribution_xml2dcat.xsl	| distribution (families) |
 
 
 
