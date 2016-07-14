@@ -14,7 +14,7 @@ Output directory is ../files/output/dcat
 ## Options 
 
 | Argument | Description| Values|
-|------------|-------------------------------------------------------------------- |-------|
+|-------------------|-------------------------------------------------------------------- |-------|
 | InputDirectory  | Directory with wsdl, xsd or xml files who need to be translated. | |
 | Format | File types needed for the input files in the input directory. | wsdl or xsd |
 | OutputDirectory | Directory where translated dcat files will be stored.	| |
