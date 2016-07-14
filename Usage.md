@@ -1,6 +1,6 @@
 # Usage
 ## Pre-requirements
-To use this tool you need an environment with an uptodate Java Development Kit (JDK).
+To use this tool you need an environment with an up-to-date Java Development Kit (JDK).
 
 ## Using compiled JAR
 
@@ -17,7 +17,7 @@ It can be found in the root: Fedict\.
 If you want to use it elsewhere copy the bat-file together with **uber-WSDL2DCAT-1.0-SNAPSHOT.jar** +   
 **files** folder.
 
-requirements: Directory files/Transformation/XSL on the same level as the bat-file.
+Requirements: Directory files/Transformation/XSL on the same level as the bat-file.
 
 ## Inside IDE
 ### Steps for using (default)
