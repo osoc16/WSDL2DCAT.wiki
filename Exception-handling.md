@@ -1,7 +1,7 @@
 #Exception handling 
 
 ##Arguments
-###Input and output directory
+###Input, output and stylesheet directory
 * When the directory doesn't exist it will be created.
 * If the argument is not a correct path the directory won't be created.
 
