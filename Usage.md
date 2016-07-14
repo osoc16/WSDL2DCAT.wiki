@@ -14,7 +14,7 @@ Use the following command:
 
 
 ## Using provided BAT and BASH file 
-To make it easier for you, we've made a BAT and Bash file respectivelly called **WSDL2DCAT.bat** (Windows only :zap:) and **WSDL2DCAT.sh** (Windows only :zap:).   
+To make it easier for you, we've made a BAT and Bash file respectivelly called **WSDL2DCAT.bat** (Windows only :zap:) and **WSDL2DCAT.sh**.   
 It can be found in the root: Fedict\WSDL2DCAT. 
 If you want to use it elsewhere copy the file together with **uber-WSDL2DCAT-1.0-SNAPSHOT.jar** +   
 **files** folder.
