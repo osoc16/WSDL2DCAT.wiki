@@ -9,7 +9,7 @@ Open CMD or bash depending on your OS.
 Use the following command:    
 `java -cp uber-WSDL2DCAT-1.0-SNAPSHOT.jar com.fedict.wsdl2dcat.WSDL2DCAT`   
 You'll be welcomed by oldskool CMD UI.   
-![BAT CMD example](https://s32.postimg.org/h5mjwy09h/BATcmd_Example.png)
+![BAT CMD example](https://s31.postimg.org/jt9wlmx23/cmd_begin.png)
 
 ## Using provided BAT and BASH file 
 To make it easier for you, we've made a BAT and Bash file respectivelly called **WSDL2DCAT.bat** (Windows only :zap:) and **WSDL2DCAT.sh** (Windows only :zap:).   
