@@ -21,4 +21,5 @@ Output directory is ../files/output/dcat
 | TranslationDirectory | Directory with the xsl transformation files | |
 | Required files directory| Directory with the input, output and stylesheet directory| |
 
-https://s31.postimg.org/k0xhutt0r/cmd_options.png
+![BAT CMD example](https://s31.postimg.org/k0xhutt0r/cmd_options.png)
+
