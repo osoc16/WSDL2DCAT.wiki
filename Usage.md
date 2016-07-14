@@ -11,13 +11,11 @@ Use the following command:
 You'll be welcomed by oldskool CMD UI.   
 ![BAT CMD example](https://s32.postimg.org/h5mjwy09h/BATcmd_Example.png)
 
-## Using provided BAT file 
-To make it easier for you, we've made a BAT file called **WSDL2DCAT.bat** (Windows only :zap:).   
-It can be found in the root: Fedict\. 
-If you want to use it elsewhere copy the bat-file together with **uber-WSDL2DCAT-1.0-SNAPSHOT.jar** +   
+## Using provided BAT and BASH file 
+To make it easier for you, we've made a BAT and Bash file respectivelly called **WSDL2DCAT.bat** (Windows only :zap:) and **WSDL2DCAT.sh** (Windows only :zap:).   
+It can be found in the root: Fedict\WSDL2DCAT. 
+If you want to use it elsewhere copy the file together with **uber-WSDL2DCAT-1.0-SNAPSHOT.jar** +   
 **files** folder.
-
-Requirements: Directory files/Transformation/XSL on the same level as the bat-file.
 
 ## Inside IDE
 ### Steps for using (default)
