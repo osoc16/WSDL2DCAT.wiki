@@ -20,3 +20,5 @@ Output directory is ../files/output/dcat
 | OutputDirectory | Directory where translated dcat files will be stored.	| |
 | TranslationDirectory | Directory with the xsl transformation files | |
 | Required files directory| Directory with the input, output and stylesheet directory| |
+
+https://s31.postimg.org/k0xhutt0r/cmd_options.png
