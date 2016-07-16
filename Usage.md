@@ -1,7 +1,10 @@
 # Usage
 ## Properties file
 
-The propertiesfile in the directory WSDL2DCAT\target\classes can be used to predefine the input, output and transformation directory. When the properties has no value or the properties file has been removed the interactive mode will start.
+The config file in the directory WSDL2DCAT\target\classes can be used to predefine the input, output and transformation directory. When the properties has no value or the properties file doesn't exist the interactive mode will start.
+This is an example of a file config_example.properties you can find it in the classes directory.
+
+![config file example](https://s31.postimg.org/hnr4v5naz/example_config.png)
 
 ## Interactive mode
 If you start the application you'll be welcomed by oldskool CMD UI.   
