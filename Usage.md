@@ -1,11 +1,12 @@
 # Usage
+## Interactive mode
 If you start the application you'll be welcomed by oldskool CMD UI.   
 ![BAT CMD example](https://s31.postimg.org/jt9wlmx23/cmd_begin.png)
 
-## Pre-requirements
+### Pre-requirements
 To use this tool you need an environment with an up-to-date Java Development Kit (JDK).
 
-## Using compiled JAR
+### Using compiled JAR
 
 Inside the folder Fedict\WSDL2DCAT\target you'll find **uber-WSDL2DCAT-1.0-SNAPSHOT.jar**     
 Open CMD or bash depending on your OS.   
@@ -13,14 +14,14 @@ Use the following command:
 `java -cp uber-WSDL2DCAT-1.0-SNAPSHOT.jar com.fedict.wsdl2dcat.WSDL2DCAT`   
 
 
-## Using provided BAT and BASH file 
+### Using provided BAT and BASH file 
 To make it easier for you, we've made a BAT and Bash file respectivelly called **WSDL2DCAT.bat** (Windows only :zap:) and **WSDL2DCAT.sh**.   
 It can be found in the root: Fedict\WSDL2DCAT. 
 If you want to use it elsewhere copy the file together with **uber-WSDL2DCAT-1.0-SNAPSHOT.jar** +   
 **files** folder.
 
-## Inside IDE
-### Steps for using (default)
+### Inside IDE
+**Steps for using (default)**
 1. Put the WSDL, XSD or FAMILIES which you want to convert in their respective folders.
 2. Run the tool.
 3. If everything goes well, you'll find DCAT files in the DCAT folder.
