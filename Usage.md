@@ -22,9 +22,10 @@ If you want to use it elsewhere copy the file together with **uber-WSDL2DCAT-1.0
 
 ### Inside IDE
 **Steps for using (default)**
-1. Put the WSDL, XSD or FAMILIES which you want to convert in their respective folders.
-2. Run the tool.
-3. If everything goes well, you'll find DCAT files in the DCAT folder.
+
+1.  Put the WSDL, XSD or FAMILIES which you want to convert in their respective folders.
+2.  Run the tool.
+3.  If everything goes well, you'll find DCAT files in the DCAT folder.
 
 ```
 
