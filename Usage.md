@@ -1,4 +1,8 @@
 # Usage
+## Properties file
+
+The propertiesfile in the directory WSDL2DCAT\target\classes can be used to predefine the input, output and transformation directory. When the properties has no value or the properties file has been removed the interactive mode will start.
+
 ## Interactive mode
 If you start the application you'll be welcomed by oldskool CMD UI.   
 ![BAT CMD example](https://s31.postimg.org/jt9wlmx23/cmd_begin.png)
@@ -29,7 +33,7 @@ If you want to use it elsewhere copy the file together with **uber-WSDL2DCAT-1.0
 
 ```
 
-fedict
+WSDL2DCAT
 └───files
     ├───Input
     │   ├───FAMILIES
