@@ -6,6 +6,8 @@ This is an example of a file config_example.properties you can find it in the sa
 
 ![config file example](https://s31.postimg.org/hnr4v5naz/example_config.png)
 
+When there is something wrong the logger will log it as explained on the exception page and the exit code will be 1.
+
 ## Interactive mode
 If you start the application you'll be welcomed by oldskool CMD UI.   
 ![BAT CMD example](https://s31.postimg.org/jt9wlmx23/cmd_begin.png)
