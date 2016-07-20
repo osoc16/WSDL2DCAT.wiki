@@ -2,10 +2,11 @@
 ## Properties file
 
 The config file in the directory WSDL2DCAT can be used to predefine the input, output and transformation directory. When the properties has no value or the properties file doesn't exist the interactive mode will start.
-This is an example of a file config_example.properties you can find it in the same directory.
 
-Example properties file:
+This is an example of a file config_example.properties (you can find it in the same directory):
 ![config file example](https://s31.postimg.org/hnr4v5naz/example_config.png)
+
+When the filedir in the properties file has value the other values will be ignored. The input, output, and transformation directory will be child directories of the new file dir. 
 
 When there is something wrong the logger will log it as explained on the exception page and the exit code will be 1.
 
