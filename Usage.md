@@ -6,7 +6,7 @@ The config file in the directory WSDL2DCAT can be used to predefine the input, o
 This is an example of a file config_example.properties (you can find it in the same directory):
 ![config file example](https://s31.postimg.org/hnr4v5naz/example_config.png)
 
-When the filedir in the properties file has value the other values will be ignored. The input, output, and transformation directory will be child directories of the new file dir. 
+When the filedir location in the properties file has value the other values will be ignored. The input, output, and transformation directory will be child directories of the new file dir. 
 
 When there is something wrong the logger will log it as explained on the exception page and the exit code will be 1.
 
