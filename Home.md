@@ -109,7 +109,7 @@ These files are XML Schemas describing the structure of the web service operatio
 
 * Why convert to DCAT?  
 By converting to DCAT every service will be linked to each related ones.
-This way time will not be wasted for unnecessary searching.
+This way time will not be wasted for unnecessary searching. And time is money so less money spent.
 
 * How is the conversion done?   
 The conversion is made using [XSLT](https://en.wikipedia.org/wiki/XSLT)
