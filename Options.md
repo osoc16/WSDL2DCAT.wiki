@@ -3,9 +3,9 @@ Output directory is **../files/output/dcat**.
 
 | Input directory                   | Format| Transformation file    | DCAT result
 | ----------|---------------------------|------|---------------------|------------------------------------------ |
-| ../files/input/wsdl     | wsdl  | ../files/transformation/xsl/wsdl2dcat.xsl | prefix,catalog and dataset |(service) |
+| ../files/input/wsdl     | wsdl  | ../files/transformation/xsl/wsdl2dcat.xsl | catalog and dataset |(service) |
 | ../files/input/xsd      | xsd   | ../files/transformation/xsl/xsd2dcat.xsl | distribution (service) |
-| ../files/input/families | xml   | ../files/transformation/xsl/prefix_catalog_xml2dcat.xsl	| prefix and  catalog (families) |
+| ../files/input/families | xml   | ../files/transformation/xsl/prefix_catalog_xml2dcat.xsl	| catalog (families) |
 |  | xml   | ../files/transformation/xsl/dataset_xml2dcat.xsl	| dataset (families) |
 |  | xml   | ../files/transformation/xsl/distribution_xml2dcat.xsl	| distribution (families) |
 
