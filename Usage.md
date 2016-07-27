@@ -1,3 +1,6 @@
+# Pre-requirements
+To use this tool you need an environment with an up-to-date Java Development Kit (JDK).
+
 # Usage
 ## Properties file
 
@@ -17,8 +20,7 @@ When there went something wrong the logger will log it as explained on the excep
 If you start the application you'll be welcomed by oldskool CMD UI.   
 ![BAT CMD example](https://s31.postimg.org/jt9wlmx23/cmd_begin.png)
 
-### Pre-requirements
-To use this tool you need an environment with an up-to-date Java Development Kit (JDK).
+
 
 ### Using compiled JAR
 
