@@ -37,7 +37,7 @@ If you want to use it elsewhere copy the BAT/BASH file together with **uber-WSDL
 **files** folder.
 
 ### Inside IDE
-**Steps for using (default)**
+**Steps for using (default usage)**
 
 1.  Put the WSDL, XSD or FAMILIES which you want to convert in their respective folders.
 2.  Run the tool.
