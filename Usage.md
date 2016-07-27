@@ -8,7 +8,7 @@ This is an example of a file config_example.properties (you can find it in the s
 
 When the filedir location in the properties file has value the other values will be ignored. The input, output, and transformation child directories of the filedir will be used. 
 
-When there is something wrong the logger will log it as explained on the exception page and the exit code will be 1.
+When there went something wrong the logger will log it as explained on the exception page and the exit code will be 1.
 
 ## Interactive mode
 If you start the application you'll be welcomed by oldskool CMD UI.   
