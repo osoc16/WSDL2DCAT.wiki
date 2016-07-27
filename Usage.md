@@ -1,5 +1,5 @@
 # Pre-requirements
-To use this tool you need an environment with an up-to-date Java Development Kit (JDK).
+To use this tool you need an environment with an up-to-date **Java Development Kit (JDK)**.
 
 # Usage
 ## Properties file
