@@ -1,7 +1,6 @@
 #Exception handling 
 
-##Arguments
-###Input, output and stylesheet directory
+##Input, output and stylesheet directory
 * When the directory doesn't exist it will be created.
 * If the argument is not a correct path the directory won't be created.
 
@@ -12,7 +11,7 @@ java.lang.IllegalArgumentException: The input directory (..) is not a directory
 	at com.fedict.wsdl2dcat.Converter.convertToDCAT(Converter.java:85)
 	at com.fedict.wsdl2dcat.WSDL2DCAT.main(WSDL2DCAT.java:69)
 ```
-###File type
+##File type
 * If there aren't files in the input directory with this file type there won't be a conversion.
 
 Logger output:
