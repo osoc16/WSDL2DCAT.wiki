@@ -8,6 +8,9 @@ This is an example of a file config_example.properties (you can find it in the s
 
 When the filedir location in the properties file has value the other values will be ignored. The input, output, and transformation child directories of the filedir will be used. 
 
+This is an example of a config file with filedirLocation:
+![config file example](https://s31.postimg.org/6uj1abhkb/filedir_example.png)
+
 When there went something wrong the logger will log it as explained on the exception page and the exit code will be 1.
 
 ## Interactive mode
