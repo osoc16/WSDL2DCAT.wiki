@@ -4,7 +4,7 @@ Application for transforming WSDL/XSD from web services to DCAT using XSLT.
 ## FAQ
 * What is [WSDL](https://en.wikipedia.org/wiki/Web_Services_Description_Language)?  
 WSDL stands for Web Service Description Language.  
-It's an [XML](https://en.wikipedia.org/wiki/XML)-language used for describing interfaces for web services.  
+It's an [XML](https://en.wikipedia.org/wiki/XML)-language used for describing web service interfaces.  
 
 Preview of an example:
 ```
